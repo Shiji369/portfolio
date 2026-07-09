@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { ShieldCheck, Calendar, MapPin, Briefcase } from "lucide-react";
+import { Calendar, MapPin, Briefcase } from "lucide-react";
 
 interface Job {
   role: string;

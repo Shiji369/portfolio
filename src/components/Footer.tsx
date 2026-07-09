@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { ChevronUp, Shield, HelpCircle, Terminal } from "lucide-react";
+import { ChevronUp, Terminal } from "lucide-react";
 
 export default function Footer() {
   const scrollToTop = () => {

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { Award, CheckSquare, Sparkles, Shield, Bookmark } from "lucide-react";
+import { Award, CheckSquare, Shield, Bookmark } from "lucide-react";
 
 interface Certificate {
   title: string;

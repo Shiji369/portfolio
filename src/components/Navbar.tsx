@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
-import { Menu, X, ShieldAlert, Terminal, Download } from "lucide-react";
+import { Menu, X, Terminal, Download } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
 
 const navItems = [

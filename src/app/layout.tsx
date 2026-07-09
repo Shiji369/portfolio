@@ -27,11 +27,11 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: "Shijimol S" }],
   creator: "Shijimol S",
-  metadataBase: new URL("https://github.com/Shiji369"),
+  metadataBase: new URL("https://shiji369.github.io/portfolio"),
   openGraph: {
     title: "Shijimol S | Cyber Security Analyst & Penetration Tester",
     description: "VAPT specialist and ethical hacker portfolio. Discover assessments, tools, and security research projects.",
-    url: "https://github.com/Shiji369",
+    url: "https://shiji369.github.io/portfolio",
     siteName: "Shijimol S Portfolio",
     type: "profile",
     images: [
@@ -65,8 +65,8 @@ export default function RootLayout({
     "@type": "Person",
     "name": "Shijimol S",
     "jobTitle": "Cyber Security Analyst & Penetration Tester",
-    "url": "https://github.com/Shiji369",
-    "image": "/images/photo.jpg",
+    "url": "https://shiji369.github.io/portfolio",
+    "image": "https://shiji369.github.io/portfolio/images/photo.jpg",
     "sameAs": [
       "https://linkedin.com/in/shijimol-s-72485936b",
       "https://github.com/Shiji369"

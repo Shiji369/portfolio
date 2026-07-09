@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Mail, Phone, MapPin, Copy, Check, Send, Download, SendHorizontal, MessageSquareCode } from "lucide-react";
+import { Mail, Phone, MapPin, Copy, Check, Send, Download, MessageSquareCode } from "lucide-react";
 import confetti from "canvas-confetti";
 
 export default function Contact() {

@@ -2,7 +2,7 @@
 
 import React from "react";
 import { motion } from "framer-motion";
-import { GraduationCap, Calendar, BookOpen, School } from "lucide-react";
+import { GraduationCap, Calendar, School } from "lucide-react";
 
 interface EducationItem {
   degree: string;

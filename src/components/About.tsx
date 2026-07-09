@@ -3,7 +3,8 @@
 import React from "react";
 import Image from "next/image";
 import { motion } from "framer-motion";
-import { ShieldAlert, BookOpen, Award, Target, Cpu, CheckCircle } from "lucide-react";
+import { ShieldAlert, Target, Cpu, CheckCircle } from "lucide-react";
+import profilePic from "../../public/images/photo.jpg";
 
 export default function About() {
   return (
@@ -30,7 +31,7 @@ export default function About() {
               
               <div className="relative bg-[#0F0F0F] p-2 rounded-2xl border border-white/10 w-[280px] h-[340px] md:w-[300px] md:h-[360px] overflow-hidden">
                 <Image
-                  src="/images/photo.jpg"
+                  src={profilePic}
                   alt="Shijimol S Profile"
                   fill
                   sizes="(max-width: 768px) 280px, 300px"

@@ -2,7 +2,7 @@
 
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Shield, Wrench, Code, Layers, Server, Brain, Check } from "lucide-react";
+import { Shield, Wrench, Code, Server, Brain } from "lucide-react";
 
 interface SkillItem {
   name: string;
