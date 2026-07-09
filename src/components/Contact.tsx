@@ -135,7 +135,7 @@ export default function Contact() {
                 <span>WHATSAPP_CONNECT</span>
               </a>
               <a
-                href="/resume.pdf"
+                href="/portfolio/resume.pdf"
                 download
                 className="flex-1 flex items-center justify-center space-x-2 bg-transparent border border-neon-blue/40 hover:border-neon-blue text-neon-blue hover:bg-neon-blue/5 px-4 py-3 rounded font-mono text-xs tracking-wider transition-all duration-300 font-bold shadow-[0_0_10px_rgba(0,191,255,0.05)]"
               >
