@@ -219,7 +219,7 @@ export default function Hero() {
           {/* Action Buttons */}
           <div className="flex flex-wrap gap-4 pt-2">
             <a
-              href="/resume.pdf"
+              href="/portfolio/resume.pdf"
               download
               className="flex items-center space-x-2 bg-neon-green text-black font-bold font-mono text-sm px-6 py-3.5 rounded hover:bg-[#00E577] transition-all duration-300 shadow-[0_0_15px_rgba(0,255,136,0.3)] hover:shadow-[0_0_25px_rgba(0,255,136,0.5)] transform hover:-translate-y-0.5"
             >
