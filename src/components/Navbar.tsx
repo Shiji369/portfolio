@@ -115,7 +115,7 @@ export default function Navbar() {
 
             {/* Resume Button */}
             <a
-              href="/resume.pdf"
+              href="/portfolio/resume.pdf"
               download
               className="flex items-center space-x-2 bg-transparent hover:bg-neon-blue/10 text-neon-blue border border-neon-blue/40 hover:border-neon-blue px-4 py-2 rounded font-mono text-xs tracking-wider transition-all duration-300 font-bold shadow-[0_0_10px_rgba(0,191,255,0.05)] hover:shadow-[0_0_15px_rgba(0,191,255,0.2)]"
             >
@@ -127,7 +127,7 @@ export default function Navbar() {
           {/* Mobile menu button */}
           <div className="md:hidden flex items-center space-x-4">
             <a
-              href="/resume.pdf"
+              href="/portfolio/resume.pdf"
               download
               className="flex items-center bg-transparent border border-neon-blue/40 text-neon-blue p-2 rounded transition-all"
               title="Download Resume"
